@@ -1,6 +1,6 @@
 # Komikku Proposal
 
-+ [Link To Download]()
++ [Link To Download](https://github.com/ChewbaccaJerky/Komikku/wiki/MVP-List)
 + [MVP List]()
 + [Schema]()
 + [Routes]()
